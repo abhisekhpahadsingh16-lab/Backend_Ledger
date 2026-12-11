@@ -14,6 +14,10 @@ const authRouter = require("./routes/auth.routes")
 const accountRouter = require("./routes/account.routes")
 const transactionRouter = require("./routes/transaction.routes")
 
+app.get("/",()=>{
+    res.send("Ledger service is up and running")
+})
+
 // use routes 
 app.use("/api/auth", authRouter)
 app.use("/api/accounts", accountRouter)
